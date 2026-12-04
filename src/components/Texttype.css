@@ -46,7 +46,6 @@
 .text-type__blink {
   display: inline-block;
 }
-
 .text-type__cursor--character .text-type__blink {
   margin-left: 0.25rem;
 }

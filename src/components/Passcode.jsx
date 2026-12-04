@@ -35,7 +35,7 @@ const Passcode = () => {
       const enteredCode = updatedPasscode.join("");
 
       if (enteredCode === correctPasscode) {
-        navigate("/orbitPage");
+        navigate("/OrbitPage");
       } else {
         setError(true);
         setPasscode(["", "", "", ""]);

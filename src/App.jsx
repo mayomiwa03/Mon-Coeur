@@ -11,7 +11,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Passcode />} />
-        <Route path="/orbitImages" element={<OrbitPage />} />
+        <Route path="/OrbitPage" element={<OrbitPage />} />
         <Route path="/Letter" element={<Letter />} />
       </Routes>
     </BrowserRouter>

@@ -20,6 +20,39 @@ const Page = styled.div`
   h3 {
     font-family: "Playpen Sans", cursive;
   }
+  button {
+    position: relative;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 15px 70px;
+    background-color: transparent;
+    color: ##000;
+    border: 1px solid #000;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    isolation: isolate;
+    transition: color 0.4s ease-in-out;
+  }
+  button span {
+    position: relative;
+    z-index: 1;
+  }
+  button::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    background-color: #000;
+    transform: skewX(-20deg) translateX(-120%);
+    z-index: -1;
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  button:hover::before {
+    transform: skewX(-20deg) translateX(0) scale(1.2);
+  }
+  button:hover {
+    color: #e75480;
+  }
 `;
 
 const Stage = styled.div`
