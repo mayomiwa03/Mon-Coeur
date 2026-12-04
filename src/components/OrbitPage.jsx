@@ -19,6 +19,9 @@ const Page = styled.div`
   background: linear-gradient(#e63946, #e75480);
   h3 {
     font-family: "Playpen Sans", cursive;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 3rem;
   }
   button {
     position: relative;
@@ -26,7 +29,7 @@ const Page = styled.div`
     font-weight: 500;
     padding: 15px 70px;
     background-color: transparent;
-    color: ##000;
+    color: #000;
     border: 1px solid #000;
     border-radius: 10px;
     cursor: pointer;
